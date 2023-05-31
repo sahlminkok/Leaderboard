@@ -4,8 +4,8 @@
   "description": "<a name=\"readme-top\"></a>",
   "main": "index.js",
   "scripts": {
-    "build": "webpack",
-    "dev": "webpack serve"
+    "build": "node init && webpack",
+    "dev": "node init && webpack serve"
   },
   "keywords": [],
   "author": "",
